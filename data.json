@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "Administrador",
+      "active": true
+    },
+    {
+      "id": 2,
+      "username": "medico",
+      "passwordHash": "2e4e70b3503b8b88bb6e7ace3b31c61b541adaf83db4e6313b6550ad01284b18",
+      "role": "Médico",
+      "active": true
+    },
+    {
+      "id": 3,
+      "username": "recepcion",
+      "passwordHash": "1270ddbd388e309b1234f4e500ea78a83c9d111040fa6cce86c31df0144a3659",
+      "role": "Recepcionista",
+      "active": true
+    }
+  ],
+  "patients": [
+    {
+      "id": 1797792133633,
+      "folio": "EXP-0001",
+      "name": "Ana Rodriguez",
+      "birthDate": "1992-03-15",
+      "phone": "6673854011",
+      "emergencyContact": "6675778899",
+      "bloodType": "0 -",
+      "allergies": "Ninguna reportada"
+    },
+    {
+      "id": 1797792602000,
+      "folio": "EXP-0002",
+      "name": "pedro cazarez",
+      "birthDate": "1985-04-23",
+      "phone": "6674224488",
+      "emergencyContact": "6675324354",
+      "bloodType": "0 -",
+      "allergies": "Ninguna reportada"
+    },
+    {
+      "id": 1797792643874,
+      "folio": "EXP-0003",
+      "name": "pedro cazarez",
+      "birthDate": "1985-04-23",
+      "phone": "6674224488",
+      "emergencyContact": "6675324354",
+      "bloodType": "A+",
+      "allergies": "Ninguna reportada"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1797792824294,
+      "patientFolio": "EXP-0001",
+      "doctor": "dr. juan carlos",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "status": "Programada"
+    },
+    {
+      "id": 1797793334040,
+      "patientFolio": "EXP-0001",
+      "doctor": "Medico",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "status": "Programada"
+    }
+  ],
+  "consultations": [
+    {
+      "id": 1797794132420,
+      "patientFolio": "EXP-0001",
+      "doctor": "medico",
+      "vitals": "120/80, 75 lpm, 36.1°C",
+      "diagnosis": "dolor de cabeza y escurrimiento nazal",
+      "notes": "",
+      "prescription": "clofenamina compuesta tomar tableta de 500g cada 8 horas por 7 dias",
+      "closed": true,
+      "createdAt": "2026-12-20T19:15:32.420Z",
+      "closedAt": "2026-12-20T19:16:21.417Z"
+    }
+  ]
+}

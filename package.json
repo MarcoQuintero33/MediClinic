@@ -1,0 +1,12 @@
+{
+  "name": "mediclinic-prototipo",
+  "version": "1.0.0",
+  "description": "Prototipo funcional de MediClinic - IS-P8",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
